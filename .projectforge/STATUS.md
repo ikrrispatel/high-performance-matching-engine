@@ -10,3 +10,5 @@ Final local gate: `scripts/project_quality_gate.sh . --stage portfolio` passed (
 
 Open blocker: `gh auth status` reports the `ikrrispatel` token is invalid and GitHub API access fails. Repository creation/push, Actions verification, profile synchronization, contribution report upload, and publication-stage approval cannot be completed without a valid user credential.
 
+Profile/contribution evidence: `reports/profile-sync/BLOCKER.md`; `scripts/contribution_report.sh` was attempted and returned the same GitHub API connection failure.
+
