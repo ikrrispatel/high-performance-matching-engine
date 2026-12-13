@@ -20,5 +20,5 @@
     "domain_validation": {"status": "pass", "evidence": ["docs/ARCHITECTURE.md", "benchmarks/RESULTS.md"]}
   },
   "critical_findings": [],
-  "publication_approval": {"status": "pending", "record": ".projectforge/STATUS.md"}
+  "publication_approval": {"status": "approved", "record": "reports/RELEASE.md"}
 }
