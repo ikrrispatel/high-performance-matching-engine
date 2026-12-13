@@ -1,0 +1,24 @@
+{
+  "stage": "publication",
+  "domain": "systems and quantitative development",
+  "complexity": "advanced",
+  "acceptance_criteria": [
+    {"id": "matching", "description": "Price-time priority, partial fills, limit and market matching pass tests.", "status": "pass", "evidence": ["tests/test_order_book.cpp"]},
+    {"id": "replay", "description": "Accepted command replay reproduces observable book state.", "status": "pass", "evidence": ["tests/test_order_book.cpp", "include/matching/order_book.hpp"]},
+    {"id": "performance", "description": "Representative benchmark compares throughput and p50/p99 with a simple baseline.", "status": "pass", "evidence": ["benchmarks/RESULTS.md", "benchmarks/bench.cpp"]}
+  ],
+  "evidence": {
+    "reference_analysis": {"status": "pass", "evidence": ["references/REFERENCE_ANALYSIS.md"]},
+    "license_review": {"status": "pass", "evidence": ["references/REFERENCE_ANALYSIS.md", "LICENSE"]},
+    "dependencies": {"status": "pass", "result": "No third-party runtime dependencies.", "evidence": ["CMakeLists.txt", "Makefile"]},
+    "tests": {"status": "pass", "result": "make test passed.", "evidence": ["tests/test_order_book.cpp"]},
+    "security": {"status": "pass", "result": "Gitleaks and Trivy passed; manual static review recorded.", "evidence": ["reports/SECURITY.md", ".github/workflows/ci.yml"]},
+    "benchmarks": {"status": "pass", "evidence": ["benchmarks/RESULTS.md", "benchmarks/bench.cpp"]},
+    "review": {"status": "pass", "evidence": ["reports/REVIEW.md"]},
+    "documentation": {"status": "pass", "evidence": ["README.md", "docs/ARCHITECTURE.md", "docs/INTERVIEW_NOTES.md"]},
+    "ci": {"status": "pass", "evidence": [".github/workflows/ci.yml"]},
+    "domain_validation": {"status": "pass", "evidence": ["docs/ARCHITECTURE.md", "benchmarks/RESULTS.md"]}
+  },
+  "critical_findings": [],
+  "publication_approval": {"status": "pending", "record": ".projectforge/STATUS.md"}
+}
